@@ -13,7 +13,7 @@ class Resume extends Component {
 
   render() {
     if (!this.props.data) return null;
-    
+
     const skillmessage = this.props.data.skillmessage;
     const education = this.props.data.education.map(function (education) {
       return (
@@ -30,17 +30,17 @@ class Resume extends Component {
 
     const work = this.props.data.work.map(function (work) {
       return (
-        <div key={work.company}>
+        <div key={work.company + work.title} style={{ marginBottom: "2em" }}>
           <h3>{work.company}</h3>
           <p className="info">
             {work.title}
             <span>&bull;</span> <em className="date">{work.years}</em>
           </p>
-          <p style={{justifyContent: 'safe center'}}>{work.description.map(function(desc) {
-      return (
-            <p>{desc}</p>
-      );
-    })}</p>
+          <ul style={{ listStyleType: "disc", paddingLeft: "1.5em", lineHeight: "1.7" }}>
+            {work.description.map(function (desc, i) {
+              return <li key={i} style={{ marginBottom: "0.7em" }}>{desc}</li>;
+            })}
+          </ul>
         </div>
       );
     });
@@ -57,6 +57,17 @@ class Resume extends Component {
         </li>
       );
     });
+
+    const certifications = this.props.data.certifications
+      ? this.props.data.certifications.map(function (cert) {
+          return (
+            <li key={cert} style={{ marginBottom: "0.4em" }}>
+              <i className="fa fa-certificate" style={{ marginRight: "0.5em", color: "#ebeeee" }}></i>
+              {cert}
+            </li>
+          );
+        })
+      : null;
 
     return (
       <section id="resume">
@@ -87,6 +98,24 @@ class Resume extends Component {
             <div className="nine columns main-col">{work}</div>
           </div>
         </Slide>
+
+        {certifications && (
+          <Slide left duration={1300}>
+            <div className="row work">
+              <div className="three columns header-col">
+                <h1>
+                  <span>Certifications</span>
+                </h1>
+              </div>
+
+              <div className="nine columns main-col">
+                <ul style={{ listStyleType: "none", padding: 0 }}>
+                  {certifications}
+                </ul>
+              </div>
+            </div>
+          </Slide>
+        )}
 
         <Slide left duration={1300}>
           <div className="row skill">
