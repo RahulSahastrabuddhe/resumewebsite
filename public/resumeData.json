@@ -3,21 +3,21 @@
     "name": "Rahul Sahastrabuddhe",
     "description": "Securing clouds, sparking innovation, and having fun. Check out my Cloud Security journey!",
     "image": "profilepic.jpg",
-    "bio": "Cloud Security Engineer IV at Credit Karma, Charlotte, NC. Master's in Computer Science (UT Dallas). Experienced in cloud security, automation, and web technologies. Passionate about building secure, scalable solutions.",
-    "background": "Over 2 years of Security Engineering and 3 years of Software Engineering experience.",
+    "bio": "Cloud Security Engineer IV at Credit Karma, Charlotte, NC. Master's in Computer Science (UT Dallas, CGPA 3.73). Experienced in cloud security, AI-driven remediation, WAF, vulnerability management, and security automation. Passionate about building secure, scalable solutions with a shift-left mindset.",
+    "background": "Over 3 years of Security Engineering and 3 years of Software Engineering experience.",
     "contactmessage": "Want to hire me? Please contact below.",
     "email": "rahulb.sahastrabuddhe@gmail.com",
     "phone": "(469) 954-6278",
     "github": "https://github.com/RahulSahastrabuddhe",
     "project": "https://github.com/RahulSahastrabuddhe",
     "address": {
-      "street": "3410 Whitehall Green Ln.",
+      "street": "",
       "city": "Charlotte",
       "state": "NC",
       "zip": "28273"
     },
     "website": "https://www.rahulsahastrabuddhe.com/",
-    "resumedownload": "https://docs.google.com/document/d/1GugoR9Gle8Z08EW_KYx0oUl4l5h4zQWu/edit?usp=sharing&ouid=110390688233393581206&rtpof=true&sd=true",
+    "resumedownload": "Resume.pdf",
     "social": [
       {
         "name": "linkedin",
@@ -32,17 +32,17 @@
     ]
   },
   "resume": {
-    "skillmessage": "Security, cloud, web, and programming skills.",
+    "skillmessage": "Cloud security, automation, AI/LLM, and full-stack engineering skills.",
     "education": [
       {
         "school": "University of Texas at Dallas, Richardson, Texas",
-        "degree": "Master’s in Computer Science | CGPA 3.73/4.0",
+        "degree": "Master's in Computer Science | CGPA 3.73/4.0",
         "graduated": "Jan 2021 - Dec 2022",
         "description": "Courses: Computer Algorithms, Database Systems, Web Programming Language, Machine Learning, Big Data Management and Analytics, Data Structures, Object Oriented Analysis and Design."
       },
       {
         "school": "S.G.G.S. Institute of Engineering & Technology, Maharashtra, India",
-        "degree": "Bachelor’s in Information Technology | CGPA 8.21/10.0",
+        "degree": "Bachelor's in Information Technology | CGPA 8.21/10.0",
         "graduated": "June 2013 - June 2017",
         "description": "Subjects: Operating Systems, Data Structures, OOP, DB Design, etc."
       }
@@ -50,32 +50,33 @@
     "work": [
       {
         "company": "Credit Karma",
-        "title": "Cloud Security Engineering IV",
+        "title": "Cloud Security Engineer IV",
         "years": "Mar 2025 – Current",
         "description": [
-          "Enrolled Wiz vulnerability management solution on CreditKarma’s cloud infrastructure for improved visibility and protection against zero days and misconfigurations.",
-          "Improved website defence against bot attacks by implementing browser impersonator detection and mitigation controls.",
-          "Automated security DM notifications to targeted employees via Slack using tines automation.",
-          "Streamlined docker image approval with automation and Jira ticketing for compliance tracking."
+          "Architected a shift-left security model with a \"Done For You\" (D4Y) auto-remediation platform on LLMs and Wiz MCP, enforcing IDE policy for software EOL, image freshness, and external image blocks.",
+          "Enrolled Wiz vulnerability management across Credit Karma's cloud infrastructure for zero-day visibility, active threat monitoring, and org-level misconfiguration remediation.",
+          "Improved website defense against bot attacks by implementing Layer 7 controls for browser-impersonator detection and mitigation.",
+          "Built a security pipeline to scan and promote external images for internal use, blocking any image failing org-level security policy."
         ]
       },
       {
         "company": "Credit Karma",
-        "title": "Cloud Security Engineering III",
+        "title": "Cloud Security Engineer III",
         "years": "Jan 2023 – Feb 2025",
         "description": [
-          "Secured web and mobile endpoints with WAF, defending against DDoS, XSS, and CSRF attacks.",
-          "Automated vulnerability scanning in Python for GCP EOL software compliance.",
-          "Led development of Risk Register (React, Node.js, GraphQL) for security risk tracking.",
-          "Developed GenAI tool (LangChain) for real-time incident analysis of WAF logs via chatbot."
+          "Led WAF initiatives defending web and mobile endpoints against DDoS, XSS, and CSRF attacks.",
+          "Automated vulnerability scanning in Python for GCP EOL software (CentOS, Node 16) and led enterprise-wide migration to supported versions.",
+          "Developed multiple security automations using Tines to eliminate time spent on repetitive tasks.",
+          "Led development of the Risk Register — a React, Node.js, and GraphQL tool for tracking security risks from identification through mitigation.",
+          "Built a GenAI tool (LangChain) for real-time WAF log analysis via a natural-language chatbot interface."
         ]
       },
       {
         "company": "Credit Karma",
-        "title": "Security Engineering Intern",
+        "title": "Security Engineer Intern",
         "years": "May 2022 – Aug 2022",
         "description": [
-          "POC for tool scanning Google Engine VMs for cleartext secrets and alerting SOC team."
+          "POC to scan GCP Compute Engine VMs for cleartext secrets and alert the Security Operations Center team."
         ]
       },
       {
@@ -83,17 +84,21 @@
         "title": "Software Engineer",
         "years": "Sep 2017 – Dec 2020",
         "description": [
-          "Created desktop app in C#, MySQL for project utilization and budgeting, saving management time.",
-          "Enhanced employee management app with Angular 8 web support for improved usability."
+          "Built a C#/MySQL desktop app for employee project utilization and budgeting, saving management time.",
+          "Added Angular 8 web support to the employee management app, improving usability for customers."
         ]
       }
     ],
+    "certifications": [
+      "GCP Professional Cloud Security Engineer",
+      "GCP Associate Cloud Engineer"
+    ],
     "skills": [
-      { "name": "Security Tools: Akamai, Wiz, Crowdstrike, Cisco Umbrella", "level": "90%" },
-      { "name": "Web Technologies: HTML, CSS, React, Node", "level": "85%" },
-      { "name": "Programming: Python, JavaScript, Go", "level": "80%" },
-      { "name": "Databases: Google SQL, GraphQL", "level": "75%" },
-      { "name": "Cloud & Tools: GCP, Docker, Splunk, NewRelic", "level": "80%" }
+      { "name": "Security & Cloud Posture: Wiz, Akamai, CrowdStrike, Cisco Umbrella, Splunk", "level": "92%" },
+      { "name": "Cloud & Tooling: GCP, Docker, jFrog Artifactory, Terraform, CircleCI", "level": "88%" },
+      { "name": "Automation & SOAR: Tines, Sourcegraph", "level": "85%" },
+      { "name": "AI / LLM: MCP Servers, LangChain, LLM SDKs, LLM-driven Remediation", "level": "80%" },
+      { "name": "Programming & Web: Python, Go, JavaScript, SQL, React, Node.js, GraphQL", "level": "85%" }
     ]
   },
   "portfolio": {
